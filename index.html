@@ -2,49 +2,709 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Computer Science ePortfolio</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 850px;
-      margin: 60px auto;
-      padding: 20px;
-      line-height: 1.6;
-      background: #f5f7fa;
-      color: #222;
-    }
-    h1, h2 { color: #203b70; }
-    section {
-      background: white;
-      padding: 20px;
-      margin: 20px 0;
-      border-radius: 10px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Matthew Lambert's Computer Science Capstone ePortfolio, showcasing software engineering, algorithms, databases, and cybersecurity.">
+    <title>Matthew Lambert | Computer Science ePortfolio</title>
+
+    <style>
+        :root {
+            --navy: #10233f;
+            --blue: #245da8;
+            --light: #f1f5f9;
+            --white: #ffffff;
+            --text: #243247;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(135deg, #10233f, #245da8);
+            color: white;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin: 0;
+        }
+
+        header p {
+            margin: 8px 0;
+        }
+
+        nav {
+            background: var(--navy);
+            padding: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        section {
+            background: white;
+            padding: 32px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            border: 1px solid #dce3eb;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--navy);
+            border-bottom: 3px solid var(--blue);
+            padding-bottom: 12px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: var(--blue);
+        }
+
+        a {
+            color: var(--blue);
+        }
+
+        .button {
+            display: inline-block;
+            background: var(--blue);
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            margin: 5px 5px 5px 0;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: var(--navy);
+        }
+
+        a:focus-visible {
+            outline: 3px solid #d97706;
+            outline-offset: 4px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e8eff8;
+            color: #173b6b;
+            padding: 5px 12px;
+            border-radius: 5px;
+            margin: 4px;
+            font-size: 0.9rem;
+        }
+
+        .video {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border: 0;
+            border-radius: 8px;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #dce3eb;
+            text-align: left;
+        }
+
+        th {
+            background: var(--navy);
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f1f5f9;
+        }
+
+        footer {
+            background: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        footer a {
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            main {
+                padding: 12px;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            nav {
+                gap: 12px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <h1>Matthew Lambert</h1>
-  <p>Computer Science ePortfolio | SNHU</p>
 
-  <section>
-    <h2>About Me</h2>
+<header>
+    <h1>Matthew Lambert</h1>
+    <p>Computer Science ePortfolio</p>
+    <p>Cybersecurity | Networking | Software Engineering</p>
+    <p>Southern New Hampshire University</p>
+    <p>CS 499 Computer Science Capstone | 2026</p>
+</header>
+
+<nav aria-label="Main navigation">
+    <a href="#assessment">Self-Assessment</a>
+    <a href="#review">Code Review</a>
+    <a href="#software">Software Engineering</a>
+    <a href="#algorithms">Algorithms</a>
+    <a href="#databases">Databases</a>
+    <a href="#skills">Technical Skills</a>
+    <a href="#outcomes">Course Outcomes</a>
+</nav>
+
+<main>
+
+<section id="assessment">
+    <h2>Professional Self-Assessment</h2>
+
+    <h3>Introduction and Professional Goals</h3>
+
     <p>
-      I am a Computer Science student at Southern
-      New Hampshire University with an interest
-      in cybersecurity, networking, and software
-      development.
+        Throughout my Bachelor of Science in Computer Science
+        program at Southern New Hampshire University, I have
+        developed technical, analytical, and professional skills
+        that have prepared me to transition into the computer
+        science industry. My primary professional interests
+        include cybersecurity, networking, technical investigations,
+        and software development.
     </p>
-  </section>
 
-  <section>
-    <h2>Capstone Artifacts</h2>
+    <p>
+        Completing my coursework and developing this ePortfolio
+        have strengthened my problem-solving abilities, critical
+        thinking, attention to detail, adaptability, and persistence.
+        My goal is to obtain a position where I can apply my
+        technical knowledge while continuing to develop my skills
+        through practical experience and professional training.
+    </p>
+
+    <h3>Collaboration and Stakeholder Communication</h3>
+
+    <p>
+        In CS 250: Software Development Lifecycle, I gained
+        experience with Agile development methodologies and
+        Scrum responsibilities. Acting as a Product Owner
+        helped me understand the importance of prioritizing
+        requirements, communicating expectations, and aligning
+        development decisions with stakeholder needs.
+    </p>
+
+    <p>
+        My professional manufacturing experience has also
+        strengthened my communication and collaboration skills.
+        I identified a potential discrepancy in a material
+        pre-weighing process and implemented an additional
+        verification step involving SAP records. This improvement
+        was incorporated into the standard operating procedure,
+        demonstrating the importance of documentation,
+        accountability, and continuous improvement.
+    </p>
+
+    <h3>Data Structures and Algorithms</h3>
+
+    <p>
+        My coursework has provided experience designing and
+        evaluating algorithms using Python, Java, and C++.
+        I have learned that algorithm selection requires
+        consideration of efficiency, correctness, complexity,
+        and the specific requirements of a computing problem.
+        Evaluating these trade-offs is essential to developing
+        effective software solutions.
+    </p>
+
+    <h3>Software Engineering and Databases</h3>
+
+    <p>
+        In CS 465: Full Stack Development, I developed a travel
+        management application using Node.js, Express, Angular,
+        and MongoDB. This project provided experience with
+        RESTful APIs, application architecture, administrative
+        interfaces, authentication, and database integration.
+    </p>
+
+    <p>
+        My database experience includes SQL, SQLite, and MongoDB.
+        These technologies have helped me understand relational
+        and nonrelational database structures, data retrieval,
+        data integrity, and the importance of selecting
+        technologies appropriate to application requirements.
+    </p>
+
+    <h3>Cybersecurity and Secure Development</h3>
+
+    <p>
+        In CS 405: Secure Coding, I gained experience identifying
+        potential vulnerabilities, implementing defensive
+        programming techniques, and evaluating software through
+        testing. Coursework involving exception handling, memory
+        protection, input validation, and SQL injection
+        demonstrated how programming decisions can introduce
+        security risks.
+    </p>
+
+    <p>
+        My full-stack development experience further strengthened
+        my understanding of password hashing, authentication
+        tokens, protected API endpoints, and input validation.
+        These experiences have encouraged me to incorporate
+        security considerations throughout the software
+        development life cycle.
+    </p>
+
+    <h3>Professional Growth and Career Preparation</h3>
+
+    <p>
+        Throughout my education, I have learned to research
+        technical documentation, troubleshoot unfamiliar
+        technologies, evaluate alternative solutions, test
+        changes, and document results. My manufacturing
+        experience complements these abilities by reinforcing
+        systematic problem-solving, quality standards, and
+        continuous improvement.
+    </p>
+
+    <h3>Introduction to My Artifacts</h3>
+
+    <p>
+        This ePortfolio contains three enhanced artifacts:
+        an Android Inventory App, a Treasure Hunt AI project,
+        and a Grazioso Salvare Animal Shelter Dashboard.
+        Together, these artifacts demonstrate my experience
+        in software engineering, algorithm development,
+        database management, and secure computing practices.
+    </p>
+
+    <p>
+        This portfolio represents the foundation I have
+        established throughout my undergraduate education
+        and my commitment to continued professional growth
+        in computer science and cybersecurity.
+    </p>
+</section>
+
+<section id="review">
+    <h2>Informal Code Review</h2>
+
+    <p>
+        This code review examines the original functionality
+        of my selected artifacts, identifies opportunities
+        for improvement, and discusses planned enhancements
+        and their alignment with the Computer Science
+        program outcomes.
+    </p>
+
+    <iframe
+        class="video"
+        src="https://www.youtube-nocookie.com/embed/zAe0JJuC2jU"
+        title="CS 499 Capstone Code Review"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+
+    <p>
+        <a class="button"
+           href="https://youtu.be/zAe0JJuC2jU">
+            Watch Code Review on YouTube
+        </a>
+    </p>
+</section>
+
+<section id="software">
+    <h2>Software Design and Engineering</h2>
+
+    <h3>Android Inventory App</h3>
+
+    <p><strong>Original Course:</strong>
+        CS 360 - Mobile Architecture and Programming
+    </p>
+
+    <div>
+        <span class="tag">Java</span>
+        <span class="tag">Android Studio</span>
+        <span class="tag">SQLite</span>
+        <span class="tag">Authentication</span>
+    </div>
+
+    <h3>Artifact Overview</h3>
+
+    <p>
+        The Android Inventory App was developed to provide
+        users with an interface for managing inventory
+        information. The project demonstrates mobile
+        application development, user authentication,
+        database integration, and application design.
+    </p>
+
+    <h3>Enhancement Focus</h3>
+
     <ul>
-      <li>Software Engineering: Android Inventory App</li>
-      <li>Algorithms: Treasure Hunt AI</li>
-      <li>Databases: Animal Shelter Dashboard</li>
+        <li>Secure authentication and password protection.</li>
+        <li>Input validation and defensive programming.</li>
+        <li>SQLite database management.</li>
+        <li>Application reliability and maintainability.</li>
     </ul>
-  </section>
+
+    <h3>Reflection</h3>
+
+    <p>
+        This artifact demonstrates the importance of designing
+        software that balances functionality, usability,
+        maintainability, and security. Enhancing the application
+        provided an opportunity to apply secure software
+        development principles to an existing mobile application.
+    </p>
+
+    <h3>Source Code</h3>
+
+    <a class="button"
+       href="https://github.com/lambert674-byte/CS499-Inventory-App-Enhanced">
+        GitHub Repository
+    </a>
+
+    <a class="button"
+       href="https://github.com/lambert674-byte/CS499-Inventory-App-Enhanced/tree/main/Original_Artifact">
+        Original Artifact
+    </a>
+
+    <a class="button"
+       href="https://github.com/lambert674-byte/CS499-Inventory-App-Enhanced/tree/main/Enhanced_Artifact">
+        Enhanced Artifact
+    </a>
+</section>
+
+<section id="algorithms">
+    <h2>Algorithms and Data Structures</h2>
+
+    <h3>Treasure Hunt AI</h3>
+
+    <p><strong>Original Course:</strong>
+        CS 370 - Current and Emerging Trends in Computer Science
+    </p>
+
+    <div>
+        <span class="tag">Python</span>
+        <span class="tag">Artificial Intelligence</span>
+        <span class="tag">A* Search</span>
+        <span class="tag">Priority Queues</span>
+        <span class="tag">Benchmarking</span>
+    </div>
+
+    <h3>Artifact Overview</h3>
+
+    <p>
+        The Treasure Hunt AI project explores intelligent
+        navigation through a maze environment. The enhanced
+        artifact incorporates A* pathfinding and compares
+        its performance with breadth-first search.
+    </p>
+
+    <h3>Implemented Enhancements</h3>
+
+    <ul>
+        <li>A* pathfinding algorithm.</li>
+        <li>Priority queue implementation.</li>
+        <li>Heuristic-based search.</li>
+        <li>Algorithm performance benchmarking.</li>
+        <li>Automated pathfinding test cases.</li>
+        <li>Performance data visualization.</li>
+    </ul>
+
+    <h3>Benchmark Results</h3>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th scope="col">Metric</th>
+                    <th scope="col">BFS</th>
+                    <th scope="col">A*</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Starting Positions</td>
+                    <td>50</td>
+                    <td>50</td>
+                </tr>
+                <tr>
+                    <td>Successful Searches</td>
+                    <td>50</td>
+                    <td>50</td>
+                </tr>
+                <tr>
+                    <td>Success Rate</td>
+                    <td>100%</td>
+                    <td>100%</td>
+                </tr>
+                <tr>
+                    <td>Average Moves</td>
+                    <td>15.64</td>
+                    <td>15.64</td>
+                </tr>
+                <tr>
+                    <td>Average Nodes Explored</td>
+                    <td>39.12</td>
+                    <td>33.76</td>
+                </tr>
+                <tr>
+                    <td>Average Search Time (ms)</td>
+                    <td>0.042</td>
+                    <td>0.078</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h3>Reflection</h3>
+
+    <p>
+        A* reduced the average number of explored nodes by
+        approximately 13.70% while maintaining the same
+        average path length and success rate as breadth-first
+        search. However, A* required more execution time in
+        the recorded benchmark.
+    </p>
+
+    <p>
+        These results demonstrate the importance of evaluating
+        algorithmic trade-offs. Reducing the search space does
+        not necessarily guarantee faster execution because
+        heuristic calculations and priority queue operations
+        introduce additional overhead.
+    </p>
+
+    <h3>Source Code</h3>
+
+    <a class="button"
+       href="https://github.com/lambert674-byte/CS499_Treasure_Hunt_AI">
+        GitHub Repository
+    </a>
+
+    <a class="button"
+       href="https://github.com/lambert674-byte/CS499_Treasure_Hunt_AI/tree/main/original">
+        Original Artifact
+    </a>
+
+    <a class="button"
+       href="https://github.com/lambert674-byte/CS499_Treasure_Hunt_AI/tree/main/enhanced">
+        Enhanced Artifact
+    </a>
+</section>
+
+<section id="databases">
+    <h2>Databases</h2>
+
+    <h3>Grazioso Salvare Animal Shelter Dashboard</h3>
+
+    <p><strong>Original Course:</strong>
+        CS 340 - Client/Server Development
+    </p>
+
+    <div>
+        <span class="tag">Python</span>
+        <span class="tag">MongoDB</span>
+        <span class="tag">PyMongo</span>
+        <span class="tag">Database Queries</span>
+    </div>
+
+    <h3>Artifact Overview</h3>
+
+    <p>
+        The Grazioso Salvare Animal Shelter Dashboard
+        demonstrates the integration of a Python application
+        with a MongoDB database. The dashboard provides an
+        interface for accessing and evaluating animal
+        shelter information.
+    </p>
+
+    <h3>Database Enhancement Focus</h3>
+
+    <ul>
+        <li>Database query design and data retrieval.</li>
+        <li>MongoDB integration.</li>
+        <li>Data validation and integrity.</li>
+        <li>Secure database interaction.</li>
+        <li>Database maintainability and efficiency.</li>
+    </ul>
+
+    <h3>Reflection</h3>
+
+    <p>
+        This artifact demonstrates the relationship between
+        database architecture, application functionality,
+        and information accessibility. Effective database
+        design requires consideration of query efficiency,
+        data integrity, maintainability, and security.
+    </p>
+
+    <p>
+        Developing this artifact strengthened my understanding
+        of nonrelational database technologies and their
+        integration with application interfaces.
+    </p>
+
+    <h3>Source Code</h3>
+
+    <a class="button"
+       href="https://github.com/lambert674-byte/CS499-Grazioso-Salvare-Enhanced">
+        GitHub Repository
+    </a>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <h3>Programming Languages</h3>
+    <span class="tag">Python</span>
+    <span class="tag">Java</span>
+    <span class="tag">C++</span>
+    <span class="tag">JavaScript</span>
+    <span class="tag">TypeScript</span>
+    <span class="tag">SQL</span>
+    <span class="tag">HTML</span>
+    <span class="tag">CSS</span>
+
+    <h3>Databases and Frameworks</h3>
+    <span class="tag">MongoDB</span>
+    <span class="tag">MySQL</span>
+    <span class="tag">SQLite</span>
+    <span class="tag">Angular</span>
+    <span class="tag">Node.js</span>
+    <span class="tag">Express</span>
+
+    <h3>Development Tools</h3>
+    <span class="tag">Git</span>
+    <span class="tag">GitHub</span>
+    <span class="tag">Visual Studio</span>
+    <span class="tag">Visual Studio Code</span>
+    <span class="tag">Android Studio</span>
+    <span class="tag">Jupyter Notebook</span>
+
+    <h3>Security and Development Practices</h3>
+    <span class="tag">Secure Coding</span>
+    <span class="tag">Input Validation</span>
+    <span class="tag">Authentication</span>
+    <span class="tag">Password Hashing</span>
+    <span class="tag">Unit Testing</span>
+    <span class="tag">Agile Development</span>
+    <span class="tag">Technical Documentation</span>
+</section>
+
+<section id="outcomes">
+    <h2>Computer Science Program Outcomes</h2>
+
+    <h3>Outcome 1 - Collaboration</h3>
+    <p>
+        Agile development experience, code review,
+        documentation, and professional collaboration
+        demonstrate my understanding of collaborative
+        environments and stakeholder decision-making.
+    </p>
+
+    <h3>Outcome 2 - Professional Communication</h3>
+    <p>
+        My code review video, enhancement narratives,
+        technical documentation, and ePortfolio demonstrate
+        written, oral, and visual communication skills.
+    </p>
+
+    <h3>Outcome 3 - Computing Solutions</h3>
+    <p>
+        The Treasure Hunt AI enhancement demonstrates
+        algorithm design, problem-solving, performance
+        evaluation, and consideration of design trade-offs.
+    </p>
+
+    <h3>Outcome 4 - Innovative Techniques and Tools</h3>
+    <p>
+        My mobile application, artificial intelligence,
+        and database artifacts demonstrate the application
+        of computing tools, programming techniques,
+        testing, and software development practices.
+    </p>
+
+    <h3>Outcome 5 - Security Mindset</h3>
+    <p>
+        My secure coding coursework, authentication
+        experience, and database development demonstrate
+        my understanding of vulnerability prevention,
+        input validation, and the protection of data
+        and application resources.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p><strong>Matthew Lambert</strong></p>
+    <p>Computer Science | Southern New Hampshire University</p>
+    <p>CS 499 Computer Science Capstone - 2026</p>
+
+    <a href="https://github.com/lambert674-byte">
+        GitHub Profile
+    </a>
+
+    <p>&copy; 2026 Matthew Lambert</p>
+</footer>
+
 </body>
 </html>
